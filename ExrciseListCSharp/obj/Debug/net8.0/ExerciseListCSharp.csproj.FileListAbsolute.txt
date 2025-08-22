@@ -1,0 +1,14 @@
+E:\Developer\Privates\course-c#\ExrciseListCSharp\ExrciseListCSharp\bin\Debug\net8.0\ExerciseListCSharp.exe
+E:\Developer\Privates\course-c#\ExrciseListCSharp\ExrciseListCSharp\bin\Debug\net8.0\ExerciseListCSharp.deps.json
+E:\Developer\Privates\course-c#\ExrciseListCSharp\ExrciseListCSharp\bin\Debug\net8.0\ExerciseListCSharp.runtimeconfig.json
+E:\Developer\Privates\course-c#\ExrciseListCSharp\ExrciseListCSharp\bin\Debug\net8.0\ExerciseListCSharp.dll
+E:\Developer\Privates\course-c#\ExrciseListCSharp\ExrciseListCSharp\bin\Debug\net8.0\ExerciseListCSharp.pdb
+E:\Developer\Privates\course-c#\ExrciseListCSharp\ExrciseListCSharp\obj\Debug\net8.0\ExerciseListCSharp.GeneratedMSBuildEditorConfig.editorconfig
+E:\Developer\Privates\course-c#\ExrciseListCSharp\ExrciseListCSharp\obj\Debug\net8.0\ExerciseListCSharp.AssemblyInfoInputs.cache
+E:\Developer\Privates\course-c#\ExrciseListCSharp\ExrciseListCSharp\obj\Debug\net8.0\ExerciseListCSharp.AssemblyInfo.cs
+E:\Developer\Privates\course-c#\ExrciseListCSharp\ExrciseListCSharp\obj\Debug\net8.0\ExerciseListCSharp.csproj.CoreCompileInputs.cache
+E:\Developer\Privates\course-c#\ExrciseListCSharp\ExrciseListCSharp\obj\Debug\net8.0\ExerciseListCSharp.dll
+E:\Developer\Privates\course-c#\ExrciseListCSharp\ExrciseListCSharp\obj\Debug\net8.0\refint\ExerciseListCSharp.dll
+E:\Developer\Privates\course-c#\ExrciseListCSharp\ExrciseListCSharp\obj\Debug\net8.0\ExerciseListCSharp.pdb
+E:\Developer\Privates\course-c#\ExrciseListCSharp\ExrciseListCSharp\obj\Debug\net8.0\ExerciseListCSharp.genruntimeconfig.cache
+E:\Developer\Privates\course-c#\ExrciseListCSharp\ExrciseListCSharp\obj\Debug\net8.0\ref\ExerciseListCSharp.dll
